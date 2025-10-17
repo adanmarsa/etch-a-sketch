@@ -1,0 +1,24 @@
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 800px;
+  height: 800px;
+  border: 1px solid black;
+}
+
+.square {
+  box-sizing: border-box; /* ensures borders included in width */
+  border: 1px solid rgb(17, 16, 16);
+}
+#newGrid {
+  margin: 10px;
+  width: 150px;
+  height: 50px;
+  background-color: aqua;
+  color: black;
+  font-weight: bold;
+}
+#newGrid:hover {
+  background-color: rgb(185, 249, 249);
+  transform: scale(1.1);
+}
